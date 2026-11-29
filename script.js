@@ -103,7 +103,7 @@
                 "s3": "Smart Lead Capture",
                 "s4": "Custom Automation",
                 "consultMessage": "Hi! I'd like to book a free consultation with AuraMind.",
-                "dLabel": "Preview of the AuraMind dashboard",
+                "dLabel": "Example preview of the AuraMind dashboard (sample data)",
                 "dSearch": "Search",
                 "dDashboard": "Dashboard",
                 "dConversations": "Conversations",
@@ -116,11 +116,11 @@
                 "dPromoTitle": "AuraMind Pro",
                 "dPromoText": "Unlock multilingual assistants and advanced workflows.",
                 "dUpgrade": "Upgrade",
-                "dStatLeads": "Leads captured (since launch)",
+                "dStatLeads": "Leads captured (example)",
                 "dStatConv": "Conversations handled",
                 "dChart": "Daily conversations handled",
-                "dMonth": "November 2026",
-                "dSince": "Since launch (monthly)",
+                "dMonth": "Dashboard preview",
+                "dSince": "Example data (monthly)",
                 "dBookings": "Total bookings",
                 "dResponse": "Avg. response",
                 "dRate": "Booking rate",
@@ -220,8 +220,8 @@
                 "fact1Text": "One-time setup fee, then a simple monthly price",
                 "fact2Value": "Included",
                 "fact2Text": "Hosting, maintenance and small updates in every plan",
-                "fact3Value": "A few hours",
-                "fact3Text": "Typical reply time to your message, every day"
+                "fact3Value": "Instant",
+                "fact3Text": "Your AI assistant replies to customers, 24/7"
             },
             "demo": {
                 "kicker": "See it in action",
@@ -262,10 +262,8 @@
                 "formNote": "Your request will open in WhatsApp so we can respond directly.",
                 "emailLabel": "Email",
                 "phoneLabel": "Phone / WhatsApp",
-                "locationLabel": "Location",
-                "locationValue": "Lefkoşa, Northern Cyprus",
                 "availabilityLabel": "Availability",
-                "availabilityValue": "Replies within a few hours, every day",
+                "availabilityValue": "Instant AI replies, 24/7",
                 "followLabel": "Follow us",
                 "formNamePlaceholder": "Your name",
                 "formBusinessPlaceholder": "Your business",
@@ -280,8 +278,7 @@
                 "solutions": "Solutions",
                 "company": "Company",
                 "connect": "Connect",
-                "copyright": "© {year} AuraMind AI. All rights reserved.",
-                "location": "Lefkoşa · Northern Cyprus"
+                "copyright": "© {year} AuraMind AI. All rights reserved."
             },
             "pricing": {
                 "metaTitle": "Pricing | AuraMind AI",
@@ -346,7 +343,7 @@
                 "q3": "Can my team take over a conversation?",
                 "a3": "Yes. The assistant handles routine questions, and your team steps in whenever a person is needed. On Business and Pro you also get instant lead notifications.",
                 "q4": "How do I get started?",
-                "a4": "Fill in the short form below. It opens WhatsApp so we can reply directly, usually within a few hours."
+                "a4": "Fill in the short form below. It opens WhatsApp so you can message us directly."
             },
             "a11y": {
                 "skip": "Skip to content",
@@ -368,7 +365,60 @@
                 "privacyTitle": "Privacy Policy | AuraMind AI",
                 "privacyDesc": "How AuraMind AI collects, uses and protects the information you share with us.",
                 "termsTitle": "Terms of Use | AuraMind AI",
-                "termsDesc": "The terms that apply when you use the AuraMind AI website."
+                "termsDesc": "The terms that apply when you use the AuraMind AI website.",
+                "pv1": "Privacy Policy",
+                "pv2": "Last updated: 1 November 2026",
+                "pv3": "This policy explains what information AuraMind AI collects through this website, how we use it, and the choices you have. We keep it short because we collect very little.",
+                "pv4": "Who we are",
+                "pv5": "AuraMind AI is an AI automation agency. You can reach us at <a href=\"mailto:hello@aiauramind.com\">hello@aiauramind.com</a> or on WhatsApp at +1 (573) 409-5760.",
+                "pv6": "What we collect",
+                "pv7": "<strong>Contact form details.</strong> If you use the consultation form, you give us your name, business name, business type, what you would like to automate, and your WhatsApp number.",
+                "pv8": "<strong>Messages you send us.</strong> If you contact us on WhatsApp, by email, or try the demo assistant, we receive whatever you write.",
+                "pv9": "<strong>Language preference.</strong> Your browser stores your chosen language (English, Turkish or Arabic) so the site remembers it. This stays on your device.",
+                "pv10": "This website does not use advertising cookies, analytics or tracking pixels.",
+                "pv11": "How the contact form works",
+                "pv12": "The form has no database behind it. When you send it, your details are placed in a WhatsApp message and WhatsApp opens so you can send it to us. The message is then handled by WhatsApp under its own terms and privacy policy.",
+                "pv13": "How we use your information",
+                "pv14": "To reply to your enquiry and discuss whether we are a good fit.",
+                "pv15": "To prepare proposals and set up services you ask us for.",
+                "pv16": "To keep in touch about work we are doing for you.",
+                "pv17": "We do not sell your information, and we do not use it for advertising.",
+                "pv18": "Who else handles it",
+                "pv19": "<strong>WhatsApp (Meta).</strong> Carries the messages you send to us.",
+                "pv20": "<strong>Google Fonts.</strong> The site loads its typefaces from Google, so your browser contacts Google servers and your IP address is visible to them.",
+                "pv21": "<strong>Our hosting provider.</strong> Serves the website and may keep standard server logs.",
+                "pv22": "Where we build an assistant for a client, the conversations that assistant handles are covered by the agreement we make with that client.",
+                "pv23": "Your choices",
+                "pv24": "You can ask us what we hold about you, ask us to correct it, or ask us to delete it. Email <a href=\"mailto:hello@aiauramind.com\">hello@aiauramind.com</a> and we will respond. You can clear your language preference at any time by clearing this site’s data in your browser.",
+                "pv25": "Children",
+                "pv26": "Our services are for businesses. We do not knowingly collect information from children.",
+                "pv27": "Changes",
+                "pv28": "If we change this policy, we will update the date at the top of this page.",
+                "tm1": "Terms of Use",
+                "tm2": "Last updated: 1 November 2026",
+                "tm3": "These terms apply when you use the AuraMind AI website. By using it, you agree to them. If you do not agree, please do not use the site.",
+                "tm4": "About the website",
+                "tm5": "The website describes the AI assistants and automation services offered by AuraMind AI. It is provided for general information.",
+                "tm6": "Our services",
+                "tm7": "Services are provided under a separate agreement or written proposal agreed with each client. Anything on this website, including descriptions, features and package contents, is a summary and does not by itself create a contract.",
+                "tm8": "Pricing",
+                "tm9": "Prices on the <a href=\"/pricing\">pricing page</a> are in US dollars. They show a one-time setup fee and a monthly fee per package. We may update prices and package contents, and we will confirm the details with you before you commit to anything.",
+                "tm10": "Using the website",
+                "tm11": "Use the site lawfully, and only for genuine enquiries about our services.",
+                "tm12": "Do not try to disrupt the site, access it in unauthorised ways, or copy it in bulk.",
+                "tm13": "Give accurate information when you contact us.",
+                "tm14": "AI assistants",
+                "tm15": "AI assistants can make mistakes. Examples and demo conversations on this site are illustrations, and results depend on how an assistant is set up for each business. We recommend that businesses review important replies and keep a person available for anything sensitive.",
+                "tm16": "Intellectual property",
+                "tm17": "The AuraMind name, logo, text, design and images on this site belong to AuraMind AI or its licensors. You may not reuse them without our written permission.",
+                "tm18": "Third-party services",
+                "tm19": "Links to WhatsApp, Instagram, LinkedIn and other services lead to sites we do not control. Their terms and privacy practices apply there.",
+                "tm20": "Liability",
+                "tm21": "We work to keep the website accurate and available, but we provide it as it is, without guarantees. To the extent the law allows, we are not responsible for losses that come from using the website or relying on its content.",
+                "tm22": "Changes to these terms",
+                "tm23": "We may update these terms from time to time. The date at the top shows when they last changed.",
+                "tm24": "Contact",
+                "tm25": "Questions about these terms? Email <a href=\"mailto:hello@aiauramind.com\">hello@aiauramind.com</a>."
             },
             "notFound": {
                 "metaTitle": "Page not found | AuraMind AI",
@@ -439,7 +489,7 @@
                 "s3": "Akıllı Müşteri Yakalama",
                 "s4": "Özel Otomasyon",
                 "consultMessage": "Merhaba! AuraMind ile ücretsiz bir danışmanlık görüşmesi ayarlamak istiyorum.",
-                "dLabel": "AuraMind panelinin önizlemesi",
+                "dLabel": "AuraMind panelinin örnek önizlemesi (örnek veri)",
                 "dSearch": "Ara",
                 "dDashboard": "Panel",
                 "dConversations": "Görüşmeler",
@@ -452,11 +502,11 @@
                 "dPromoTitle": "AuraMind Pro",
                 "dPromoText": "Çok dilli asistanların ve gelişmiş iş akışlarının kilidini açın.",
                 "dUpgrade": "Yükselt",
-                "dStatLeads": "Yakalanan potansiyel müşteri (başlangıçtan beri)",
+                "dStatLeads": "Yakalanan potansiyel müşteri (örnek)",
                 "dStatConv": "Yönetilen görüşme",
                 "dChart": "Günlük yönetilen görüşmeler",
-                "dMonth": "Kasım 2026",
-                "dSince": "Başlangıçtan beri (aylık)",
+                "dMonth": "Panel önizlemesi",
+                "dSince": "Örnek veri (aylık)",
                 "dBookings": "Toplam rezervasyon",
                 "dResponse": "Ort. yanıt süresi",
                 "dRate": "Rezervasyon oranı",
@@ -556,8 +606,8 @@
                 "fact1Text": "Tek seferlik kurulum ücreti, sonrasında sade bir aylık fiyat",
                 "fact2Value": "Dahil",
                 "fact2Text": "Her pakette barındırma, bakım ve küçük güncellemeler",
-                "fact3Value": "Birkaç saat",
-                "fact3Text": "Mesajınıza her gün verilen tipik yanıt süresi"
+                "fact3Value": "Anında",
+                "fact3Text": "Yapay zeka asistanınız müşterilere 7/24 yanıt verir"
             },
             "demo": {
                 "kicker": "Örnek görüşme",
@@ -598,10 +648,8 @@
                 "formNote": "Talebiniz WhatsApp’ta açılır; böylece size doğrudan yanıt verebiliriz.",
                 "emailLabel": "E-posta",
                 "phoneLabel": "Telefon / WhatsApp",
-                "locationLabel": "Konum",
-                "locationValue": "Lefkoşa, Kuzey Kıbrıs",
                 "availabilityLabel": "Müsaitlik",
-                "availabilityValue": "Her gün birkaç saat içinde yanıt veriyoruz",
+                "availabilityValue": "Yapay zeka anında yanıtlar, 7/24",
                 "followLabel": "Bizi takip edin",
                 "formNamePlaceholder": "Adınız",
                 "formBusinessPlaceholder": "İşletmeniz",
@@ -616,8 +664,7 @@
                 "solutions": "Çözümler",
                 "company": "Şirket",
                 "connect": "Bize Ulaşın",
-                "copyright": "© {year} AuraMind AI. Tüm hakları saklıdır.",
-                "location": "Lefkoşa · Kuzey Kıbrıs"
+                "copyright": "© {year} AuraMind AI. Tüm hakları saklıdır."
             },
             "pricing": {
                 "metaTitle": "Fiyatlandırma | AuraMind AI",
@@ -682,7 +729,7 @@
                 "q3": "Ekibim görüşmeyi devralabilir mi?",
                 "a3": "Evet. Asistan rutin soruları yanıtlar, bir insana ihtiyaç duyulduğunda ekibiniz devreye girer. Business ve Pro'da ayrıca anında müşteri bildirimi alırsınız.",
                 "q4": "Nasıl başlarım?",
-                "a4": "Aşağıdaki kısa formu doldurun. Doğrudan yanıt verebilmemiz için WhatsApp açılır; genellikle birkaç saat içinde dönüş yaparız."
+                "a4": "Aşağıdaki kısa formu doldurun. Bize doğrudan yazabilmeniz için WhatsApp açılır."
             },
             "a11y": {
                 "skip": "İçeriğe geç",
@@ -704,7 +751,60 @@
                 "privacyTitle": "Gizlilik Politikası | AuraMind AI",
                 "privacyDesc": "AuraMind AI'ın bizimle paylaştığınız bilgileri nasıl topladığı, kullandığı ve koruduğu.",
                 "termsTitle": "Kullanım Koşulları | AuraMind AI",
-                "termsDesc": "AuraMind AI web sitesini kullanırken geçerli olan koşullar."
+                "termsDesc": "AuraMind AI web sitesini kullanırken geçerli olan koşullar.",
+                "pv1": "Gizlilik Politikası",
+                "pv2": "Son güncelleme: 1 Kasım 2026",
+                "pv3": "Bu politika, AuraMind AI'ın bu web sitesi üzerinden hangi bilgileri topladığını, bunları nasıl kullandığını ve sahip olduğunuz seçenekleri açıklar. Çok az bilgi topladığımız için kısa tutuyoruz.",
+                "pv4": "Biz kimiz",
+                "pv5": "AuraMind AI bir yapay zeka otomasyon ajansıdır. Bize <a href=\"mailto:hello@aiauramind.com\">hello@aiauramind.com</a> adresinden veya WhatsApp'tan <bdi dir=\"ltr\">+1 (573) 409-5760</bdi> numarasıyla ulaşabilirsiniz.",
+                "pv6": "Neler topluyoruz",
+                "pv7": "<strong>İletişim formu bilgileri.</strong> Danışmanlık formunu kullanırsanız bize adınızı, işletme adınızı, işletme türünüzü, neyi otomatikleştirmek istediğinizi ve WhatsApp numaranızı vermiş olursunuz.",
+                "pv8": "<strong>Bize gönderdiğiniz mesajlar.</strong> Bizimle WhatsApp veya e-posta ile iletişime geçerseniz ya da demo asistanını denerseniz, yazdığınız her şeyi alırız.",
+                "pv9": "<strong>Dil tercihi.</strong> Tarayıcınız, sitenin seçtiğiniz dili hatırlaması için dilinizi (İngilizce, Türkçe veya Arapça) saklar. Bu bilgi cihazınızda kalır.",
+                "pv10": "Bu web sitesi reklam çerezleri, analiz araçları veya izleme pikselleri kullanmaz.",
+                "pv11": "İletişim formu nasıl çalışır",
+                "pv12": "Formun arkasında bir veritabanı yoktur. Formu gönderdiğinizde bilgileriniz bir WhatsApp mesajına yerleştirilir ve mesajı bize göndermeniz için WhatsApp açılır. Mesaj daha sonra WhatsApp tarafından kendi şartları ve gizlilik politikası kapsamında işlenir.",
+                "pv13": "Bilgilerinizi nasıl kullanıyoruz",
+                "pv14": "Talebinize yanıt vermek ve birlikte çalışmak için uygun olup olmadığımızı görüşmek.",
+                "pv15": "Talep ettiğiniz hizmetler için teklif hazırlamak ve kurulumu yapmak.",
+                "pv16": "Sizin için yürüttüğümüz işler hakkında iletişimde kalmak.",
+                "pv17": "Bilgilerinizi satmıyoruz ve reklam amacıyla kullanmıyoruz.",
+                "pv18": "Bilgileri başka kimler işliyor",
+                "pv19": "<strong>WhatsApp (Meta).</strong> Bize gönderdiğiniz mesajları iletir.",
+                "pv20": "<strong>Google Fonts.</strong> Site yazı tiplerini Google'dan yükler; bu nedenle tarayıcınız Google sunucularıyla iletişim kurar ve IP adresiniz onlar tarafından görülebilir.",
+                "pv21": "<strong>Barındırma sağlayıcımız.</strong> Web sitesini sunar ve standart sunucu günlükleri tutabilir.",
+                "pv22": "Bir müşteri için asistan geliştirdiğimizde, bu asistanın yürüttüğü görüşmeler o müşteriyle yaptığımız sözleşme kapsamındadır.",
+                "pv23": "Seçimleriniz",
+                "pv24": "Hakkınızda neler tuttuğumuzu sorabilir, düzeltmemizi veya silmemizi isteyebilirsiniz. <a href=\"mailto:hello@aiauramind.com\">hello@aiauramind.com</a> adresine e-posta gönderin, yanıt vereceğiz. Dil tercihinizi, tarayıcınızdaki bu siteye ait verileri temizleyerek istediğiniz zaman silebilirsiniz.",
+                "pv25": "Çocuklar",
+                "pv26": "Hizmetlerimiz işletmelere yöneliktir. Çocuklardan bilerek bilgi toplamıyoruz.",
+                "pv27": "Değişiklikler",
+                "pv28": "Bu politikayı değiştirirsek, bu sayfanın üstündeki tarihi güncelleriz.",
+                "tm1": "Kullanım Koşulları",
+                "tm2": "Son güncelleme: 1 Kasım 2026",
+                "tm3": "Bu koşullar, AuraMind AI web sitesini kullandığınızda geçerlidir. Siteyi kullanarak bu koşulları kabul etmiş olursunuz. Kabul etmiyorsanız lütfen siteyi kullanmayın.",
+                "tm4": "Web sitesi hakkında",
+                "tm5": "Web sitesi, AuraMind AI'ın sunduğu yapay zeka asistanlarını ve otomasyon hizmetlerini tanıtır. Genel bilgilendirme amacıyla sunulmuştur.",
+                "tm6": "Hizmetlerimiz",
+                "tm7": "Hizmetler, her müşteriyle ayrıca yapılan bir sözleşme veya yazılı teklif kapsamında sunulur. Bu web sitesindeki açıklamalar, özellikler ve paket içerikleri dahil her şey bir özettir ve tek başına sözleşme oluşturmaz.",
+                "tm8": "Fiyatlandırma",
+                "tm9": "<a href=\"/pricing\">Fiyatlandırma sayfasındaki</a> fiyatlar ABD doları cinsindendir. Paket başına tek seferlik bir kurulum ücreti ve aylık bir ücret gösterirler. Fiyatları ve paket içeriklerini güncelleyebiliriz; herhangi bir taahhüde girmeden önce ayrıntıları sizinle teyit ederiz.",
+                "tm10": "Web sitesini kullanırken",
+                "tm11": "Siteyi yasalara uygun biçimde ve yalnızca hizmetlerimizle ilgili gerçek taleplerle kullanın.",
+                "tm12": "Siteyi aksatmaya, yetkisiz yollarla erişmeye veya toplu olarak kopyalamaya çalışmayın.",
+                "tm13": "Bizimle iletişime geçerken doğru bilgi verin.",
+                "tm14": "Yapay zeka asistanları",
+                "tm15": "Yapay zeka asistanları hata yapabilir. Bu sitedeki örnekler ve demo görüşmeleri birer örnektir; sonuçlar, bir asistanın her işletme için nasıl kurulduğuna bağlıdır. İşletmelerin önemli yanıtları gözden geçirmesini ve hassas konular için bir kişiyi hazır tutmasını öneririz.",
+                "tm16": "Fikri mülkiyet",
+                "tm17": "AuraMind adı, logosu, metinleri, tasarımı ve bu sitedeki görseller AuraMind AI'a veya lisans verenlerine aittir. Yazılı iznimiz olmadan yeniden kullanamazsınız.",
+                "tm18": "Üçüncü taraf hizmetler",
+                "tm19": "WhatsApp, Instagram, LinkedIn ve diğer hizmetlere giden bağlantılar, kontrolümüzde olmayan sitelere yönlendirir. Orada onların şartları ve gizlilik uygulamaları geçerlidir.",
+                "tm20": "Sorumluluk",
+                "tm21": "Web sitesinin doğru ve erişilebilir kalması için çalışırız ancak siteyi olduğu gibi, garanti vermeden sunarız. Yasaların izin verdiği ölçüde, web sitesinin kullanımından veya içeriğine güvenilmesinden doğan kayıplardan sorumlu değiliz.",
+                "tm22": "Bu koşullardaki değişiklikler",
+                "tm23": "Bu koşulları zaman zaman güncelleyebiliriz. Sayfanın üstündeki tarih, en son ne zaman değiştiğini gösterir.",
+                "tm24": "İletişim",
+                "tm25": "Bu koşullar hakkında sorularınız mı var? <a href=\"mailto:hello@aiauramind.com\">hello@aiauramind.com</a> adresine e-posta gönderin."
             },
             "notFound": {
                 "metaTitle": "Sayfa bulunamadı | AuraMind AI",
@@ -775,7 +875,7 @@
                 "s3": "جذب ذكي للعملاء المحتملين",
                 "s4": "أتمتة مخصصة",
                 "consultMessage": "مرحبًا! أود حجز استشارة مجانية مع AuraMind.",
-                "dLabel": "معاينة للوحة تحكم AuraMind",
+                "dLabel": "معاينة توضيحية للوحة تحكم AuraMind (بيانات توضيحية)",
                 "dSearch": "بحث",
                 "dDashboard": "لوحة التحكم",
                 "dConversations": "المحادثات",
@@ -788,11 +888,11 @@
                 "dPromoTitle": "AuraMind Pro",
                 "dPromoText": "افتح المساعدين متعددي اللغات وسير العمل المتقدم.",
                 "dUpgrade": "ترقية",
-                "dStatLeads": "العملاء المحتملون (منذ الإطلاق)",
+                "dStatLeads": "العملاء المحتملون (مثال)",
                 "dStatConv": "المحادثات المُدارة",
                 "dChart": "المحادثات اليومية المُدارة",
-                "dMonth": "نوفمبر 2026",
-                "dSince": "منذ الإطلاق (شهريًا)",
+                "dMonth": "معاينة اللوحة",
+                "dSince": "بيانات توضيحية (شهريًا)",
                 "dBookings": "إجمالي الحجوزات",
                 "dResponse": "متوسط زمن الرد",
                 "dRate": "معدل الحجز",
@@ -892,8 +992,8 @@
                 "fact1Text": "رسوم إعداد لمرة واحدة، ثم سعر شهري بسيط",
                 "fact2Value": "مشمولة",
                 "fact2Text": "الاستضافة والصيانة والتحديثات الصغيرة في كل باقة",
-                "fact3Value": "بضع ساعات",
-                "fact3Text": "وقت الرد المعتاد على رسالتك، كل يوم"
+                "fact3Value": "فوري",
+                "fact3Text": "يردّ مساعدك الذكي على العملاء على مدار الساعة"
             },
             "demo": {
                 "kicker": "شاهد الأمر عمليًا",
@@ -934,10 +1034,8 @@
                 "formNote": "سيُفتح طلبك في واتساب حتى نتمكن من الرد عليك مباشرة.",
                 "emailLabel": "البريد الإلكتروني",
                 "phoneLabel": "الهاتف / واتساب",
-                "locationLabel": "الموقع",
-                "locationValue": "نيقوسيا (لفكوشا)، شمال قبرص",
                 "availabilityLabel": "التوفر",
-                "availabilityValue": "نرد خلال ساعات قليلة كل يوم",
+                "availabilityValue": "ردود فورية بالذكاء الاصطناعي، 24/7",
                 "followLabel": "تابعنا",
                 "formNamePlaceholder": "اسمك",
                 "formBusinessPlaceholder": "اسم عملك",
@@ -952,8 +1050,7 @@
                 "solutions": "الحلول",
                 "company": "الشركة",
                 "connect": "تواصل",
-                "copyright": "© {year} AuraMind AI. جميع الحقوق محفوظة.",
-                "location": "نيقوسيا · شمال قبرص"
+                "copyright": "© {year} AuraMind AI. جميع الحقوق محفوظة."
             },
             "pricing": {
                 "metaTitle": "الأسعار | AuraMind AI",
@@ -1018,7 +1115,7 @@
                 "q3": "هل يستطيع فريقي تولي المحادثة؟",
                 "a3": "نعم. يتولى المساعد الأسئلة المعتادة، ويتدخل فريقك عند الحاجة إلى شخص. وفي Business وPro تصلك أيضًا إشعارات فورية بالعملاء.",
                 "q4": "كيف أبدأ؟",
-                "a4": "املأ النموذج القصير أدناه. سيُفتح واتساب لنرد عليك مباشرة، عادةً خلال ساعات قليلة."
+                "a4": "املأ النموذج القصير أدناه. سيُفتح واتساب لتتمكن من مراسلتنا مباشرة."
             },
             "a11y": {
                 "skip": "انتقل إلى المحتوى",
@@ -1040,7 +1137,60 @@
                 "privacyTitle": "سياسة الخصوصية | AuraMind AI",
                 "privacyDesc": "كيف تجمع AuraMind AI المعلومات التي تشاركها معنا وكيف تستخدمها وتحميها.",
                 "termsTitle": "شروط الاستخدام | AuraMind AI",
-                "termsDesc": "الشروط المطبقة عند استخدام موقع AuraMind AI."
+                "termsDesc": "الشروط المطبقة عند استخدام موقع AuraMind AI.",
+                "pv1": "سياسة الخصوصية",
+                "pv2": "آخر تحديث: 1 نوفمبر 2026",
+                "pv3": "توضح هذه السياسة المعلومات التي تجمعها AuraMind AI عبر هذا الموقع، وكيف نستخدمها، والخيارات المتاحة لك. نبقيها قصيرة لأننا نجمع القليل جدًا من المعلومات.",
+                "pv4": "من نحن",
+                "pv5": "AuraMind AI وكالة لأتمتة الأعمال بالذكاء الاصطناعي. يمكنك التواصل معنا عبر <a href=\"mailto:hello@aiauramind.com\">hello@aiauramind.com</a> أو على واتساب على الرقم <bdi dir=\"ltr\">+1 (573) 409-5760</bdi>.",
+                "pv6": "ما الذي نجمعه",
+                "pv7": "<strong>بيانات نموذج التواصل.</strong> إذا استخدمت نموذج الاستشارة، فإنك تزودنا باسمك، واسم نشاطك التجاري، ونوعه، وما ترغب في أتمتته، ورقم واتساب الخاص بك.",
+                "pv8": "<strong>الرسائل التي ترسلها إلينا.</strong> إذا تواصلت معنا عبر واتساب أو البريد الإلكتروني، أو جرّبت المساعد التجريبي، فإننا نستلم كل ما تكتبه.",
+                "pv9": "<strong>تفضيل اللغة.</strong> يحفظ متصفحك اللغة التي اخترتها (الإنجليزية أو التركية أو العربية) كي يتذكرها الموقع. وتبقى هذه المعلومة على جهازك.",
+                "pv10": "لا يستخدم هذا الموقع ملفات تعريف ارتباط إعلانية ولا أدوات تحليلات ولا بكسلات تتبّع.",
+                "pv11": "كيف يعمل نموذج التواصل",
+                "pv12": "لا توجد قاعدة بيانات خلف النموذج. عند إرساله توضع بياناتك في رسالة واتساب ويُفتح واتساب لتتمكن من إرسالها إلينا. ثم تتم معالجة الرسالة بواسطة واتساب وفق شروطه وسياسة الخصوصية الخاصة به.",
+                "pv13": "كيف نستخدم معلوماتك",
+                "pv14": "للرد على استفسارك ومناقشة ما إذا كنا مناسبين لك.",
+                "pv15": "لإعداد العروض وتجهيز الخدمات التي تطلبها منا.",
+                "pv16": "للبقاء على تواصل معك بشأن العمل الذي ننجزه لصالحك.",
+                "pv17": "نحن لا نبيع معلوماتك ولا نستخدمها للإعلانات.",
+                "pv18": "من يتعامل مع المعلومات أيضًا",
+                "pv19": "<strong>واتساب (Meta).</strong> ينقل الرسائل التي ترسلها إلينا.",
+                "pv20": "<strong>Google Fonts.</strong> يحمّل الموقع خطوطه من Google، لذا يتصل متصفحك بخوادم Google ويكون عنوان IP الخاص بك ظاهرًا لها.",
+                "pv21": "<strong>مزوّد الاستضافة لدينا.</strong> يقدّم الموقع وقد يحتفظ بسجلات الخادم المعتادة.",
+                "pv22": "عندما نبني مساعدًا لأحد العملاء، تخضع المحادثات التي يتولاها هذا المساعد للاتفاقية التي نبرمها مع ذلك العميل.",
+                "pv23": "خياراتك",
+                "pv24": "يمكنك أن تسألنا عمّا نحتفظ به عنك، أو أن تطلب تصحيحه أو حذفه. راسلنا على <a href=\"mailto:hello@aiauramind.com\">hello@aiauramind.com</a> وسنرد عليك. ويمكنك مسح تفضيل اللغة في أي وقت بمسح بيانات هذا الموقع في متصفحك.",
+                "pv25": "الأطفال",
+                "pv26": "خدماتنا موجهة للشركات. ولا نجمع معلومات من الأطفال عن علم.",
+                "pv27": "التغييرات",
+                "pv28": "إذا غيّرنا هذه السياسة، فسنحدّث التاريخ في أعلى هذه الصفحة.",
+                "tm1": "شروط الاستخدام",
+                "tm2": "آخر تحديث: 1 نوفمبر 2026",
+                "tm3": "تسري هذه الشروط عند استخدامك لموقع AuraMind AI. باستخدامك للموقع فإنك توافق عليها. وإذا لم تكن موافقًا فنرجو ألا تستخدم الموقع.",
+                "tm4": "عن الموقع",
+                "tm5": "يعرض الموقع مساعدي الذكاء الاصطناعي وخدمات الأتمتة التي تقدمها AuraMind AI. وهو مقدَّم لأغراض المعلومات العامة.",
+                "tm6": "خدماتنا",
+                "tm7": "تُقدَّم الخدمات بموجب اتفاقية منفصلة أو عرض مكتوب يُتفق عليه مع كل عميل. وكل ما يرد في هذا الموقع، بما في ذلك الأوصاف والميزات ومحتويات الباقات، هو ملخص ولا ينشئ بحد ذاته عقدًا.",
+                "tm8": "الأسعار",
+                "tm9": "الأسعار الواردة في <a href=\"/pricing\">صفحة الأسعار</a> بالدولار الأمريكي. وهي توضح رسوم إعداد لمرة واحدة ورسومًا شهرية لكل باقة. قد نحدّث الأسعار ومحتويات الباقات، وسنؤكد لك التفاصيل قبل أن تلتزم بأي شيء.",
+                "tm10": "استخدام الموقع",
+                "tm11": "استخدم الموقع بشكل قانوني، ولاستفسارات حقيقية فقط عن خدماتنا.",
+                "tm12": "لا تحاول تعطيل الموقع أو الوصول إليه بطرق غير مصرح بها أو نسخه بكميات كبيرة.",
+                "tm13": "قدّم معلومات دقيقة عند التواصل معنا.",
+                "tm14": "مساعدو الذكاء الاصطناعي",
+                "tm15": "قد يرتكب مساعدو الذكاء الاصطناعي أخطاء. الأمثلة والمحادثات التجريبية في هذا الموقع هي لأغراض التوضيح، وتعتمد النتائج على كيفية إعداد المساعد لكل نشاط تجاري. ونوصي الشركات بمراجعة الردود المهمة وإبقاء شخص متاحًا للأمور الحساسة.",
+                "tm16": "الملكية الفكرية",
+                "tm17": "اسم AuraMind وشعارها ونصوصها وتصميمها وصور هذا الموقع مملوكة لشركة AuraMind AI أو للجهات المرخِّصة لها. ولا يجوز لك إعادة استخدامها دون إذن كتابي منا.",
+                "tm18": "خدمات الأطراف الثالثة",
+                "tm19": "الروابط إلى واتساب وإنستغرام ولينكدإن وغيرها تقود إلى مواقع لا نتحكم بها. وتسري هناك شروطها وممارسات الخصوصية الخاصة بها.",
+                "tm20": "المسؤولية",
+                "tm21": "نعمل على إبقاء الموقع دقيقًا ومتاحًا، لكننا نقدمه كما هو دون ضمانات. وبالقدر الذي يسمح به القانون، لا نتحمل المسؤولية عن الخسائر الناتجة عن استخدام الموقع أو الاعتماد على محتواه.",
+                "tm22": "التغييرات على هذه الشروط",
+                "tm23": "قد نحدّث هذه الشروط من حين لآخر. ويوضح التاريخ في أعلى الصفحة آخر موعد لتغييرها.",
+                "tm24": "التواصل",
+                "tm25": "هل لديك أسئلة حول هذه الشروط؟ راسلنا على <a href=\"mailto:hello@aiauramind.com\">hello@aiauramind.com</a>."
             },
             "notFound": {
                 "metaTitle": "الصفحة غير موجودة | AuraMind AI",
@@ -1164,6 +1314,11 @@
                 } else {
                     element.textContent = value;
                 }
+            });
+
+            document.querySelectorAll("[data-i18n-html]").forEach((element) => {
+                const value = lookup(element.getAttribute("data-i18n-html"), lang);
+                if (value !== undefined) element.innerHTML = value; // trusted, bundled strings only
             });
 
             document.querySelectorAll("[data-i18n-placeholder]").forEach((element) => {
@@ -1375,7 +1530,13 @@
         /* Highlights the link of the section crossing the middle of the viewport. */
         function setupActiveLinks() {
             const sections = document.querySelectorAll("main section[id]");
-            const links = document.querySelectorAll('.nav-links a[href^="#"]');
+            if ((document.body.getAttribute("data-page") || "home") !== "home") return;
+            const idOf = (link) => {
+                const href = link.getAttribute("href") || "";
+                const match = href.match(/^\/?#(.+)$/);
+                return match ? match[1] : href === "/pricing" ? "pricing" : null;
+            };
+            const links = Array.from(document.querySelectorAll(".nav-links a")).filter((link) => idOf(link));
             if (!sections.length || !links.length || !("IntersectionObserver" in window)) return;
 
             const observer = new IntersectionObserver(
@@ -1385,7 +1546,7 @@
                         const id = entry.target.getAttribute("id");
 
                         links.forEach((link) => {
-                            const active = link.getAttribute("href") === `#${id}`;
+                            const active = idOf(link) === id;
                             link.classList.toggle("is-active", active);
                             if (active) link.setAttribute("aria-current", "location");
                             else link.removeAttribute("aria-current");
@@ -1563,10 +1724,10 @@
     ===================================================== */
 
     const HeroSky = (() => {
-        const DW = 1672, DH = 941;
-        let section, stars, rim, video, raf = 0, videoStarted = false;
+        const DW = 1672, DH = 1310; /* DH covers the whole dashboard so nothing is cut off */
+        let section, stars, rim, nebula, raf = 0, nebulaStarted = false;
 
-        const isMobile = () => window.innerWidth < 900 || window.innerHeight > window.innerWidth;
+        const isMobile = () => window.innerWidth < 1100 || window.innerHeight >= window.innerWidth; /* must match the CSS stacked-layout query */
 
         function drawStars(w, h, dpr) {
             const ctx = stars.getContext("2d");
@@ -1605,7 +1766,7 @@
             const dpr = Math.min(window.devicePixelRatio || 1, 2);
             let scale = 1;
             if (!isMobile()) {
-                scale = Math.min(section.clientWidth / DW, window.innerHeight / DH);
+                scale = Math.min(section.clientWidth / DW, 2.2);
                 section.style.setProperty("--zs", scale.toFixed(4));
                 section.style.setProperty("--zh", Math.round(DH * scale) + "px");
             } else {
@@ -1616,22 +1777,60 @@
             [stars, rim].forEach((c) => { c.width = w; c.height = h; });
             drawStars(w, h, dpr);
             drawRim(w, h, scale, dpr);
-            maybeStartVideo();
+            startNebula();
         }
 
-        function maybeStartVideo() {
-            if (!video || videoStarted || isMobile() || prefersReducedMotion.matches) return;
-            videoStarted = true;
-            video.preload = "auto";
-            video.addEventListener("canplay", () => {
-                video.play().then(() => video.classList.add("is-on")).catch(() => {});
-            }, { once: true });
-            video.load();
+        /* Animated nebula (replaces the old hero-nebula.mp4): drifting violet clouds plus a soft
+           highlight that glides along the rim. Drawn at low resolution and scaled up, so it is cheap. */
+        function startNebula() {
+            if (!nebula || nebulaStarted || isMobile()) return;
+            nebulaStarted = true;
+            const ctx = nebula.getContext("2d");
+            const W = nebula.width, H = nebula.height, U = W / DW; /* stage px -> canvas px */
+            const blobs = [
+                { x: .16, y: .30, r: .34, c: "109,61,240", a: .42, s: .09, p: 0.0 },
+                { x: .84, y: .26, r: .32, c: "155,107,255", a: .34, s: .07, p: 1.7 },
+                { x: .50, y: .10, r: .40, c: "192,107,255", a: .20, s: .05, p: 3.1 },
+                { x: .30, y: .62, r: .30, c: "84,44,210", a: .26, s: .06, p: 4.4 },
+                { x: .72, y: .60, r: .28, c: "120,70,235", a: .24, s: .08, p: 5.6 }
+            ];
+            const glow = (x, y, r, c, a) => {
+                const g = ctx.createRadialGradient(x, y, 0, x, y, r);
+                g.addColorStop(0, `rgba(${c},${a})`);
+                g.addColorStop(1, `rgba(${c},0)`);
+                ctx.fillStyle = g;
+                ctx.fillRect(x - r, y - r, r * 2, r * 2);
+            };
+            const render = (t) => {
+                ctx.clearRect(0, 0, W, H);
+                ctx.globalCompositeOperation = "lighter";
+                blobs.forEach((b) => {
+                    const x = (b.x + Math.sin(t * b.s + b.p) * 0.09) * W;
+                    const y = (b.y + Math.cos(t * b.s * 1.3 + b.p) * 0.12) * H;
+                    const r = b.r * W * (1 + 0.1 * Math.sin(t * 0.45 + b.p));
+                    glow(x, y, r, b.c, b.a * (0.8 + 0.2 * Math.sin(t * 0.6 + b.p)));
+                });
+                /* highlight travelling along the rim arc (radius .75*DW, crest 70px) */
+                const R = DW * 0.75, cx = DW / 2, cy = 70 + R, th = 0.5 * Math.sin(t * 0.22);
+                glow((cx + R * Math.sin(th)) * U, (cy - R * Math.cos(th)) * U, 220 * U, "214,198,255", 0.3);
+                ctx.globalCompositeOperation = "source-over";
+            };
+
+            if (prefersReducedMotion.matches) { render(2.5); nebula.classList.add("is-on"); return; }
+
+            let visible = true, last = 0;
             if ("IntersectionObserver" in window) {
-                new IntersectionObserver(([entry]) => {
-                    if (entry.isIntersecting) video.play().catch(() => {}); else video.pause();
-                }).observe(section);
+                new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; }).observe(section);
             }
+            const tick = (ms) => {
+                requestAnimationFrame(tick);
+                if (!visible || document.hidden || isMobile() || ms - last < 33) return; /* ~30 fps */
+                last = ms;
+                render(ms / 1000);
+            };
+            render(0);
+            nebula.classList.add("is-on");
+            requestAnimationFrame(tick);
         }
 
         function schedule() { if (!raf) raf = requestAnimationFrame(fit); }
@@ -1640,9 +1839,8 @@
             section = document.getElementById("home");
             stars = document.getElementById("zlStars");
             rim = document.getElementById("zlRim");
-            video = document.getElementById("zlGlow");
+            nebula = document.getElementById("zlNebula");
             if (!section || !stars || !rim || !section.classList.contains("zl")) return;
-            if (video && prefersReducedMotion.matches) { video.remove(); video = null; }
             fit();
             window.addEventListener("resize", schedule);
         }
