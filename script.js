@@ -1763,7 +1763,7 @@
 
         function fit() {
             raf = 0;
-            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            const dpr = isMobile() ? 1 : Math.min(window.devicePixelRatio || 1, 2);
             let scale = 1;
             if (!isMobile()) {
                 scale = Math.min(section.clientWidth / DW, 2.2);
@@ -1773,8 +1773,10 @@
                 section.style.removeProperty("--zs");
                 section.style.removeProperty("--zh");
             }
-            const w = Math.round(section.clientWidth * dpr), h = Math.round(section.clientHeight * dpr);
-            [stars, rim].forEach((c) => { c.width = w; c.height = h; });
+            /* On phones the sky only needs the top of the (tall, stacked) hero, so keep the canvases small. */
+            const cssH = isMobile() ? Math.min(section.clientHeight, 900) : section.clientHeight;
+            const w = Math.round(section.clientWidth * dpr), h = Math.round(cssH * dpr);
+            [stars, rim].forEach((c) => { c.width = w; c.height = h; c.style.height = isMobile() ? cssH + "px" : ""; });
             drawStars(w, h, dpr);
             drawRim(w, h, scale, dpr);
             startNebula();
@@ -1861,6 +1863,8 @@
         const C0 = [109, 61, 240], C1 = [155, 107, 255], C2 = [220, 207, 255];
         const AMBIENT = 0.16, STRONG = 0.9;
         const calm = prefersReducedMotion.matches;
+        const small = window.matchMedia("(max-width: 900px), (pointer: coarse)").matches; /* phones/tablets: keep it light */
+        let last = 0;
         let cv, ctx, W = 0, H = 0, step = 0, cols = 0, rows = 0, seed = [];
         let mx = -9999, my = -9999, tmx = -9999, tmy = -9999, strength = 0, targets = [], hero = null, queued = false;
 
@@ -1868,7 +1872,7 @@
         const mix = (a, b, t) => a.map((v, k) => Math.round(v + (b[k] - v) * t));
 
         function size() {
-            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            const dpr = small ? 1 : Math.min(window.devicePixelRatio || 1, 2);
             W = cv.clientWidth; H = cv.clientHeight;
             cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
             ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -1894,7 +1898,9 @@
             ctx.clearRect(0, 0, W, H);
             if (hero && hero.getBoundingClientRect().bottom >= H) return; /* hero fills the screen */
             mx += (tmx - mx) * 0.12; my += (tmy - my) * 0.12;
-            strength += (targetStrength() - strength) * 0.08;
+            const goal = targetStrength();
+            strength += (goal - strength) * 0.08;
+            if (small && goal === 0 && strength < 0.02) return; /* phones: only draw where it is wanted (FAQ, contact, footer) */
             ctx.globalAlpha = AMBIENT + (STRONG - AMBIENT) * strength;
             const top = H * 0.1, full = H * 0.36, R = step * 0.37;
             for (let j = 0; j < rows; j++) {
@@ -1919,7 +1925,10 @@
             ctx.globalAlpha = 1;
         }
 
-        function loop(ms) { draw(ms / 1000); requestAnimationFrame(loop); }
+        function loop(ms) {
+            if (!document.hidden && (!small || ms - last >= 50)) { last = ms; draw(ms / 1000); } /* ~20 fps on phones */
+            requestAnimationFrame(loop);
+        }
 
         /* Reduced motion: no loop, redraw one still frame when something changes. */
         function request() {
