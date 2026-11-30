@@ -3552,7 +3552,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 @media (max-width: 767px) {
     body :is(.problem-card, .service-card, .service-card.featured, .industry-card, .industry-card.featured,
              .step-card, .step-card:not(:last-child), .capability-item, .why-row, .x-card, .x-card.f, .plan-card, .plan-card.featured) {
-        background: #1A1A20 !important;
+        background: rgba(26, 26, 32, 0.72) !important;
         border: 1px solid rgba(160, 140, 230, 0.35) !important;
         border-radius: 20px !important;
         min-height: 0 !important;
@@ -3569,4 +3569,20 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
     body .industry-card .industry-body { padding: 24px 20px 20px; }
     body :is(.plan-card.featured, .x-card.f, .service-card.featured) { border-color: rgba(190, 170, 255, 0.7) !important; }
     body :is(.step-card, .problem-card, .service-card, .why-row, .capability-item) p { color: #B4B4BE !important; }
+}
+
+/* ===== MOBILE CARDS: soft purple/gold glow around the cards (outside only, no blur layers) ===== */
+@media (max-width: 767px) {
+    body :is(.problem-card, .service-card, .industry-card, .step-card, .capability-item, .why-row, .x-card, .plan-card) {
+        box-shadow: -10px -6px 46px rgba(141, 120, 216, 0.57), 12px 10px 50px rgba(214, 160, 96, 0.33) !important;
+    }
+    body :is(.problem-card, .service-card, .industry-card, .step-card, .capability-item, .why-row, .x-card, .plan-card):nth-child(3n+2) {
+        box-shadow: -10px -6px 46px rgba(200, 190, 240, 0.45), 12px 10px 50px rgba(141, 120, 216, 0.45) !important;
+    }
+    body :is(.problem-card, .service-card, .industry-card, .step-card, .capability-item, .why-row, .x-card, .plan-card):nth-child(3n) {
+        box-shadow: -10px -6px 46px rgba(214, 160, 96, 0.42), 12px 10px 50px rgba(141, 120, 216, 0.51) !important;
+    }
+    body :is(.service-card.featured, .x-card.f, .plan-card.featured, .industry-card.featured) {
+        box-shadow: 0 0 46px rgba(160, 135, 240, 0.75), 10px 12px 44px rgba(214, 160, 96, 0.45) !important;
+    }
 }
