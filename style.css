@@ -3456,3 +3456,94 @@ body .contact-info-item { background: rgba(14, 13, 20, 0.94); }
 @media (max-width: 600px) {
     .contact-section .contact-header, .faq-section .section-heading { padding: 22px 20px; }
 }
+
+
+/* =========================================================
+   MOBILE QUALITY PASS
+   - "How it works" cards lost their dark fill + border below 950px
+     (an old rule hid the pseudo-element that now draws them)
+   - lighter, tighter cards; no blur layers or backdrop blur on phones
+   - single-column contact cards, bigger tap targets, calmer animation
+========================================================= */
+body .step-card:not(:last-child)::after { display: block !important; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+@media (max-width: 900px) {
+    /* backdrop blur is the most expensive thing on mobile GPUs: backgrounds below are near-opaque anyway */
+    *, *::before, *::after { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+    .navbar, .navbar.is-scrolled { background: rgba(8, 8, 10, 0.96); }
+    .mobile-nav-links { background: rgba(8, 8, 10, 0.99); }
+    .glow { filter: blur(70px); width: 360px; height: 360px; }
+
+    /* continuous animations that keep big layers repainting */
+    .zl-sky #zlRim, .zl-sky #zlStars,
+    .solution-orbit, .solution-core-glow,
+    .form-touch, .form-touch::after, .lead-form-header::before { animation: none !important; }
+}
+
+@media (max-width: 767px) {
+    .section { padding: 64px 0; }
+    .section-heading { margin-bottom: 36px; }
+
+    /* cards: slim border, no empty gap between icon and title, no blurred glow layer */
+    body :is(.problem-card, .service-card, .service-card.featured, .industry-card, .industry-card.featured,
+             .step-card, .capability-item, .why-row, .x-card, .x-card.f, .plan-card, .plan-card.featured) {
+        --gc-border: 3px;
+        --gc-radius: 24px;
+        min-height: 0;
+        padding: calc(var(--gc-border) + 20px);
+    }
+    body .capability-item.capability-item { --gc-border: 3px; --gc-radius: 22px; min-height: 0; padding: calc(var(--gc-border) + 18px); }
+    body .why-row.why-row { --gc-border: 3px; --gc-radius: 24px; gap: 12px; padding: calc(var(--gc-border) + 20px); }
+    body .industry-card.industry-card { padding: var(--gc-border); }
+    body .industry-card .industry-body { padding: 28px 18px 20px; }
+    body :is(.problem-card, .service-card, .service-card.featured, .industry-card, .industry-card.featured,
+             .step-card, .capability-item, .why-row, .x-card, .x-card.f, .plan-card, .plan-card.featured)::before { display: none; }
+    body :is(.problem-card, .service-card, .service-card.featured, .step-card, .capability-item, .why-row,
+             .x-card, .x-card.f, .plan-card, .plan-card.featured)::after { box-shadow: 0 10px 28px rgba(141, 120, 216, 0.16); }
+    body :is(.problem-number, .service-icon, .step-marker, .capability-icon, .why-icon) { margin: 0 0 14px !important; width: 28px !important; height: 28px !important; }
+    body :is(.problem-number, .service-icon, .step-marker, .capability-icon, .why-icon) svg { width: 28px; height: 28px; }
+    body :is(.problem-grid, .services-grid, .industries-grid, .steps-grid, .x-grid, .plans-grid, .capability-list, .why-list) { gap: 14px; }
+    body .plan-card .plan-badge, body .x-card .x-pop { inset-inline-start: 24px; }
+
+    /* orbit graphic must never be wider than the screen */
+    .solution-visual { min-height: 340px; overflow: hidden; }
+    .solution-orbit-one { width: min(300px, 76vw); height: min(300px, 76vw); }
+    .solution-orbit-two { width: min(380px, 94vw); height: min(380px, 94vw); }
+}
+
+@media (max-width: 600px) {
+    .contact-info-grid { grid-template-columns: 1fr; }
+    .contact-info-item { padding: 16px 18px; }
+    .contact-info-text strong { overflow-wrap: anywhere; }
+
+    /* comfortable tap targets */
+    .footer-link-group a, .footer-legal a { display: inline-block; padding: 11px 6px; }
+    .footer-legal { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 8px; }
+    .logo { min-height: 44px; }
+    .lang-option { min-width: 44px; min-height: 44px; }
+    .nav-container .mobile-menu-button { width: 44px; height: 44px; }
+    .btn, .nav-button { min-height: 48px; }
+    .x-faq summary { min-height: 48px; }
+}
+
+/* ===== MOBILE FINAL FIXES ===== */
+@media (max-width: 767px) {
+    .solution-visual { overflow: visible; padding-bottom: 28px; }
+    .plans-grid, .x-grid { gap: 30px; }
+}
+@media (max-width: 600px) {
+    .footer-links { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 20px; }
+    .footer-link-group { gap: 0; }
+    .footer-link-group:last-child { grid-column: 1 / -1; }
+    .footer-link-group:last-child a { display: inline-flex; margin-inline-end: 18px; }
+    .footer-links a { padding: 9px 0; min-height: 40px; display: flex; align-items: center; }
+}
+@media (max-width: 600px) {
+    body .footer-link-group { align-items: flex-start; text-align: start; gap: 0; }
+    body .footer-link-group strong { margin: 0 0 4px; font-size: .8rem; text-align: start; }
+    body .footer-link-group:last-child { flex-direction: row; flex-wrap: wrap; column-gap: 20px; }
+    body .footer-link-group:last-child strong { flex: 0 0 100%; }
+    body .footer-links a { font-size: .9rem; padding: 8px 0; min-height: 40px; }
+}
