@@ -3547,3 +3547,26 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
     body .footer-link-group:last-child strong { flex: 0 0 100%; }
     body .footer-links a { font-size: .9rem; padding: 8px 0; min-height: 40px; }
 }
+
+/* ===== MOBILE CARDS: plain, robust rendering (no gradient-border / blur tricks) ===== */
+@media (max-width: 767px) {
+    body :is(.problem-card, .service-card, .service-card.featured, .industry-card, .industry-card.featured,
+             .step-card, .step-card:not(:last-child), .capability-item, .why-row, .x-card, .x-card.f, .plan-card, .plan-card.featured) {
+        background: #1A1A20 !important;
+        border: 1px solid rgba(160, 140, 230, 0.35) !important;
+        border-radius: 20px !important;
+        min-height: 0 !important;
+        padding: 22px !important;
+        box-shadow: none !important;
+        filter: none !important;
+    }
+    body :is(.problem-card, .service-card, .service-card.featured, .industry-card, .industry-card.featured,
+             .step-card, .step-card:not(:last-child), .capability-item, .why-row, .x-card, .x-card.f, .plan-card, .plan-card.featured)::before,
+    body :is(.problem-card, .service-card, .service-card.featured, .industry-card, .industry-card.featured,
+             .step-card, .step-card:not(:last-child), .capability-item, .why-row, .x-card, .x-card.f, .plan-card, .plan-card.featured)::after,
+    html[dir="rtl"] body .step-card:not(:last-child)::after { display: none !important; }
+    body .industry-card.industry-card { padding: 0 !important; overflow: hidden; }
+    body .industry-card .industry-body { padding: 24px 20px 20px; }
+    body :is(.plan-card.featured, .x-card.f, .service-card.featured) { border-color: rgba(190, 170, 255, 0.7) !important; }
+    body :is(.step-card, .problem-card, .service-card, .why-row, .capability-item) p { color: #B4B4BE !important; }
+}
