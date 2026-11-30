@@ -1900,7 +1900,6 @@
             mx += (tmx - mx) * 0.12; my += (tmy - my) * 0.12;
             const goal = targetStrength();
             strength += (goal - strength) * 0.08;
-            if (small && goal === 0 && strength < 0.02) return; /* phones: only draw where it is wanted (FAQ, contact, footer) */
             ctx.globalAlpha = AMBIENT + (STRONG - AMBIENT) * strength;
             const top = H * 0.1, full = H * 0.36, R = step * 0.37;
             for (let j = 0; j < rows; j++) {
