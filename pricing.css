@@ -1,11 +1,3 @@
-/* =========================================================
-   AuraMind: pricing.css
-   Pricing page + 404 page extras. Loads after style.css and
-   reuses its tokens (--primary, --gold, --text, --muted ...).
-   Plan cards themselves are the glow cards defined in style.css.
-========================================================= */
-
-/* ---- Hero ---- */
 .pricing-hero {
     position: relative;
     overflow: hidden;
@@ -28,8 +20,6 @@
     font-size: clamp(.95rem, 1.6vw, 1.08rem);
     line-height: 1.7;
 }
-
-/* ---- One-time setup fee ---- */
 .setup-fee {
     display: flex;
     align-items: center;
@@ -53,11 +43,7 @@
     letter-spacing: -0.02em;
     white-space: nowrap;
 }
-
-/* ---- Plans section spacing ---- */
 .pricing-plans { padding: clamp(28px, 5vw, 56px) 0 clamp(56px, 8vw, 96px); }
-
-/* ---- Plan price breakdown ---- */
 body .plan-card .plan-price {
     display: flex;
     align-items: baseline;
@@ -80,8 +66,6 @@ body .plan-card .plan-first {
 }
 body .plan-card .btn { width: 100%; justify-content: center; margin-top: 14px; }
 body .plan-card > a:last-child { align-self: stretch; }
-
-/* ---- Notes ---- */
 .pricing-notes { padding: 0 0 clamp(40px, 6vw, 72px); }
 .notes-box {
     max-width: 760px;
@@ -110,8 +94,6 @@ body .plan-card > a:last-child { align-self: stretch; }
     border-radius: 50%;
     background: linear-gradient(137deg, var(--primary), var(--gold));
 }
-
-/* ---- Closing CTA ---- */
 .pricing-cta { padding: 0 0 clamp(64px, 9vw, 110px); }
 .pricing-cta-inner {
     max-width: 760px;
@@ -124,8 +106,6 @@ body .plan-card > a:last-child { align-self: stretch; }
 }
 .pricing-cta-inner h2 { margin: 0 0 10px; color: #fff; font-size: clamp(1.4rem, 3vw, 2rem); letter-spacing: -0.02em; }
 .pricing-cta-inner p { margin: 0 auto 24px; max-width: 480px; color: var(--muted); line-height: 1.7; }
-
-/* ---- 404 ---- */
 .notfound-inner { position: relative; z-index: 1; }
 .notfound-code {
     margin: 0 0 8px;
@@ -139,8 +119,5 @@ body .plan-card > a:last-child { align-self: stretch; }
     -webkit-text-fill-color: transparent;
     color: transparent;
 }
-
-@media (max-width: 520px) {
-    .setup-fee { flex-direction: column; align-items: flex-start; gap: 8px; padding: 18px 22px; }
-    .notes-box { padding: 24px 22px; }
-}
+@media (max-width: 520px) {.setup-fee { flex-direction: column; align-items: flex-start; gap: 8px; padding: 18px 22px; }
+.notes-box { padding: 24px 22px; }}
