@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Payments admin | AuraMind AI</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#08080A">
+    <meta name="color-scheme" content="dark">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+    <link rel="stylesheet" href="style.css?v=20261130f">
+    <link rel="stylesheet" href="admin.css?v=1">
+</head>
+<body class="ad-body">
+    <header class="ad-top">
+        <a href="/" class="logo"><span class="logo-text">AURAMIND<span class="accent"> AI</span></span></a>
+        <span class="ad-title">Payments admin</span>
+        <button type="button" class="ad-ghost" id="logoutBtn" hidden>Sign out</button>
+    </header>
+
+    <main class="ad-wrap">
+        <section class="ad-login" id="login">
+            <h1>Admin sign in</h1>
+            <p>Enter the admin password. It is checked on the server and never stored in this page's code.</p>
+            <form id="loginForm">
+                <input type="password" id="pw" autocomplete="current-password" placeholder="Admin password" required>
+                <button class="btn btn-primary" type="submit">Sign in</button>
+            </form>
+            <p class="ad-error" id="loginError" role="alert"></p>
+        </section>
+
+        <section id="dash" hidden>
+            <div class="ad-stats" id="stats"></div>
+
+            <div class="ad-toolbar">
+                <input type="search" id="search" placeholder="Search name, business, email or TXID">
+                <select id="filter" aria-label="Filter">
+                    <option value="">All customers</option>
+                    <option value="pending">Needs verification</option>
+                    <option value="setup">Setup fee unpaid</option>
+                    <option value="due">Payment due / overdue</option>
+                    <option value="active">Active</option>
+                </select>
+                <button class="ad-ghost" id="refreshBtn" type="button">Refresh</button>
+                <button class="ad-ghost" id="previewBtn" type="button">Preview reminders</button>
+                <button class="btn btn-primary ad-send" id="sendBtn" type="button">Send reminders now</button>
+            </div>
+            <div class="ad-banner" id="banner" hidden></div>
+            <div class="ad-report" id="report" hidden></div>
+
+            <div class="ad-tablewrap">
+                <table class="ad-table">
+                    <thead><tr>
+                        <th>Customer</th><th>Package</th><th>Initial payment</th><th>Monthly payment</th><th>Setup fee</th><th>Outstanding</th><th>Next due</th>
+                    </tr></thead>
+                    <tbody id="rows"></tbody>
+                </table>
+            </div>
+            <p class="ad-empty" id="empty" hidden>No customers yet. Submissions from the checkout page will appear here.</p>
+        </section>
+    </main>
+    <script type="module" src="admin.js?v=2"></script>
+</body>
+</html>
