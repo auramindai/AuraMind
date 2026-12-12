@@ -287,7 +287,11 @@
                 "ctaTitle": "Not sure which plan fits?",
                 "ctaText": "Tell us about your business and we’ll recommend the right package.",
                 "ctaButton": "Talk to us",
-                "waMessage": "Hi AuraMind, I'm interested in the plan:"
+                "waMessage": "Hi AuraMind, I'm interested in the plan:",
+                "payUsdt": "Pay with USDT",
+                "note4": "Payments are made in USDT through Binance and verified manually by our team.",
+                "checkoutMetaTitle": "Checkout | AuraMind AI",
+                "checkoutMetaDescription": "Pay for your AuraMind AI package securely with USDT through Binance."
             },
             "preview": {
                 "title": "Simple, transparent pricing",
@@ -638,7 +642,11 @@
                 "ctaTitle": "Hangi plan size uygun, emin değil misiniz?",
                 "ctaText": "İşletmenizi bize anlatın, size doğru paketi önerelim.",
                 "ctaButton": "Bizimle konuşun",
-                "waMessage": "Merhaba AuraMind, şu planla ilgileniyorum:"
+                "waMessage": "Merhaba AuraMind, şu planla ilgileniyorum:",
+                "payUsdt": "USDT ile öde",
+                "note4": "Ödemeler Binance üzerinden USDT ile yapılır ve ekibimiz tarafından manuel olarak doğrulanır.",
+                "checkoutMetaTitle": "Ödeme | AuraMind AI",
+                "checkoutMetaDescription": "AuraMind AI paketinizi Binance üzerinden USDT ile güvenle ödeyin."
             },
             "preview": {
                 "title": "Sade ve şeffaf fiyatlandırma",
@@ -989,7 +997,11 @@
                 "ctaTitle": "لست متأكدًا أي باقة تناسبك؟",
                 "ctaText": "أخبرنا عن عملك وسنوصي لك بالباقة المناسبة.",
                 "ctaButton": "تحدث معنا",
-                "waMessage": "مرحبًا AuraMind، أنا مهتم بباقة:"
+                "waMessage": "مرحبًا AuraMind، أنا مهتم بباقة:",
+                "payUsdt": "الدفع بعملة USDT",
+                "note4": "تتم المدفوعات بعملة USDT عبر Binance ويتحقق منها فريقنا يدويًا.",
+                "checkoutMetaTitle": "الدفع | AuraMind AI",
+                "checkoutMetaDescription": "ادفع ثمن باقة AuraMind AI بأمان بعملة USDT عبر Binance."
             },
             "preview": {
                 "title": "أسعار بسيطة وشفافة",
@@ -1179,6 +1191,7 @@
             const keys = {
                 home: ["meta.title", "meta.description", "meta.ogDescription"],
                 pricing: ["pricing.metaTitle", "pricing.metaDescription", "pricing.metaDescription"],
+                checkout: ["pricing.checkoutMetaTitle", "pricing.checkoutMetaDescription", "pricing.checkoutMetaDescription"],
                 notfound: ["notFound.metaTitle", null, null],
                 privacy: ["legal.privacyTitle", "legal.privacyDesc", "legal.privacyDesc"],
                 terms: ["legal.termsTitle", "legal.termsDesc", "legal.termsDesc"]
